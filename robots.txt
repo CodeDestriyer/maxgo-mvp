@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://codedestriyer.github.io/maxgo-mvp/sitemap.xml
